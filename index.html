@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>可愛貓 B｜CAT B 的小宇宙</title>
+  <meta name="description" content="轉一轉、看一看，從每個角度認識綠眼睛、白手套的可愛貓 B。">
+  <meta property="og:title" content="可愛貓 B｜CAT B 的小宇宙">
+  <meta property="og:description" content="轉一轉、看一看，從每個角度認識可愛貓 B。">
+  <meta property="og:image" content="og.png">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+</head>
+<body>
+<main>
+  <nav class="nav" aria-label="主要導覽">
+    <a class="brand" href="#top" aria-label="可愛貓 B 首頁"><span class="brand-dot"></span> CAT B</a>
+    <div class="nav-links"><a href="#meet">認識 B</a><a href="#diary">B 的日記</a><a class="nav-pill" href="#play">和 B 玩</a></div>
+  </nav>
+
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow"><span>●</span> 歡迎來到 B 的小宇宙</p>
+      <h1>遇見 B，<br>一隻住在<br><em>螢幕裡</em>的貓。</h1>
+      <p class="lede">拖曳、轉一轉，從每個角度認識這位綠眼睛、白手套，偶爾高冷但始終可愛的毛茸茸室友。</p>
+      <div class="hero-actions"><a class="button primary" href="#play">和 B 玩一下 <span>→</span></a><a class="text-link" href="#diary">看看牠的日常 ↘</a></div>
+      <div class="mini-note"><span>♡</span> 今日心情：等罐罐</div>
+    </div>
+    <div class="stage-wrap" id="play">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="stage">
+        <div class="stage-label">B · 360°</div>
+        <model-viewer src="assets/cat-b.glb" poster="assets/cat-b.jpg" alt="可愛貓 B 的 3D 模型" camera-controls auto-rotate shadow-intensity="1.2" exposure="1.05" environment-image="neutral" interaction-prompt="auto"></model-viewer>
+        <div class="drag-hint"><span>↔</span> 拖曳旋轉 · 滾輪縮放</div>
+      </div>
+      <div class="floating-tag tag-one">綠眼睛<br><b>100%</b></div><div class="floating-tag tag-two">白手套<br>已裝備 ✓</div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div>慢慢靠近・輕輕呼嚕・看看窗外・等待罐罐・慢慢靠近・輕輕呼嚕・看看窗外・等待罐罐・</div></div>
+
+  <section class="intro" id="meet">
+    <div class="section-number">01 / HELLO B</div>
+    <div><p class="kicker">黑白燕尾服 · 翡翠綠眼睛</p><h2>看起來很有距離，<br>其實只是<em>正在觀察。</em></h2></div>
+    <p class="intro-copy">B 喜歡安靜地坐在門邊，認真看著每一件小事。牠有蓬鬆的白領巾、整齊的白襪子，還有一雙像寶石一樣的眼睛。</p>
+  </section>
+
+  <section class="traits" aria-label="B 的個性">
+    <article class="trait lavender"><span class="trait-icon">◌</span><p>專長 01</p><h3>定格凝視</h3><span>只要 B 看得夠久，罐罐就會自己出現。</span></article>
+    <article class="trait pink"><span class="trait-icon">≈</span><p>專長 02</p><h3>柔軟呼嚕</h3><span>低頻、穩定，是家裡最好的背景音樂。</span></article>
+    <article class="trait mint"><span class="trait-icon">✦</span><p>專長 03</p><h3>優雅白襪</h3><span>走到哪裡，都像剛參加完一場正式晚宴。</span></article>
+  </section>
+
+  <section class="diary" id="diary">
+    <div class="photo-card"><img src="assets/cat-b.jpg" alt="坐在粉色門邊的可愛貓 B"><span class="photo-caption">B，正在很認真地可愛。</span></div>
+    <div class="diary-copy"><span class="section-number light">02 / B'S DIARY</span><p class="kicker">一張照片，一個小故事</p><h2>今天也有好好地，<br><em>成為自己。</em></h2><p>有些日子適合追光點，有些日子只想坐著發呆。B 提醒我們：慢一點，也是一種很好的生活方式。</p><a class="button light-button" href="#top">再看一次 3D B <span>↑</span></a></div>
+  </section>
+
+  <footer><div class="footer-mark">B<span>♡</span></div><p>謝謝你來看 B。<br>下次見，記得帶罐罐。</p><a href="#top">回到頂端 ↑</a></footer>
+</main>
+</body>
+</html>
